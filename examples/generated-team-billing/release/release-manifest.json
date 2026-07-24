@@ -1,0 +1,17 @@
+{
+  "productionRequested": false,
+  "rollback": [
+    "Disable feature flag.",
+    "Redeploy previous known-good artifact.",
+    "Run rollback smoke test.",
+    "Open incident record if customer impact occurred."
+  ],
+  "steps": [
+    "Confirm CI for pinned commit.",
+    "Apply backward-compatible migrations.",
+    "Deploy canary with feature flag disabled.",
+    "Run production smoke test.",
+    "Enable for internal account, then 5%, then 100%."
+  ],
+  "strategy": "feature-flagged canary"
+}

@@ -1,0 +1,14 @@
+{
+  "assumptions": [
+    "The repository can be built in an isolated worktree.",
+    "Existing tests are the baseline regression signal."
+  ],
+  "nonGoals": [
+    "Annual billing",
+    "Usage-based pricing",
+    "Tax calculation outside the existing provider"
+  ],
+  "outcome": "A workspace owner can add a payment method and see a clear monthly team total before confirming checkout.",
+  "successMetric": "At least 70% of invited workspace owners complete checkout within seven days",
+  "user": "Workspace owner of a small B2B SaaS team"
+}

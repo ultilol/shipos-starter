@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "requiredStages": ["frame", "plan", "build", "review", "qa", "release", "docs", "observe"],
+  "requiredEvidence": ["tests", "browser", "rollback"],
+  "humanGates": ["production_deploy", "destructive_migration", "external_communication", "spend_change"],
+  "maxEstimatedCostUsd": 25,
+  "failClosed": true
+}

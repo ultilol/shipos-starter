@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "request": "examples/feature-request.json",
+  "sealedExpectation": {
+    "status": "ready",
+    "stages": ["frame", "plan", "build", "review", "qa", "release", "docs", "observe"],
+    "evidenceKinds": ["browser", "docs", "review", "rollback", "telemetry", "tests"],
+    "blockerCount": 0
+  }
+}

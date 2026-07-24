@@ -1,0 +1,21 @@
+{
+  "branch": "shipos/team-billing",
+  "expectedEvidence": [
+    "patch.diff",
+    "test-results.json",
+    "changed-files.json"
+  ],
+  "instructions": [
+    "Inspect repository conventions before editing.",
+    "Implement the smallest complete vertical slice.",
+    "Add or update tests before declaring completion.",
+    "Record changed files and commands with exit codes.",
+    "Do not deploy or communicate externally."
+  ],
+  "repository": {
+    "baseBranch": "main",
+    "commit": "example-commit-7f3a9c2",
+    "name": "acme-saas",
+    "path": "../acme-saas"
+  }
+}

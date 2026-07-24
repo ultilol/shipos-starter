@@ -1,0 +1,156 @@
+{
+  "adapterVersions": {
+    "browser": "mock-browser@1.0.0",
+    "executor": "mock-executor@1.0.0"
+  },
+  "blockedBy": [],
+  "createdAt": "2026-07-24T22:18:00.642Z",
+  "policyHash": "cd59f856025b774e909cc38cd82b8b73d50b15c7266f7d16e45c78b33549349a",
+  "repositoryCommit": "example-commit-7f3a9c2",
+  "requestHash": "fe9b03635d581d2bebda0e41cf4faf819da78b91fa06375be4b46e9ea63cafc4",
+  "requestPath": "feature-request.json",
+  "runId": "demo-team-billing",
+  "schemaVersion": 1,
+  "stages": [
+    {
+      "artifacts": [
+        "frame/problem-frame.json"
+      ],
+      "blockedBy": [],
+      "evidence": [],
+      "finishedAt": "2026-07-24T22:18:00.655Z",
+      "name": "frame",
+      "startedAt": "2026-07-24T22:18:00.653Z",
+      "status": "passed",
+      "summary": "Feature framed around one user outcome and one measurable result."
+    },
+    {
+      "artifacts": [
+        "plan/plan.json"
+      ],
+      "blockedBy": [],
+      "evidence": [],
+      "finishedAt": "2026-07-24T22:18:00.656Z",
+      "name": "plan",
+      "startedAt": "2026-07-24T22:18:00.655Z",
+      "status": "passed",
+      "summary": "Product, engineering, and rollout plans generated with explicit acceptance checks."
+    },
+    {
+      "artifacts": [
+        "build/work-order.json",
+        "build/changed-files.json"
+      ],
+      "blockedBy": [],
+      "evidence": [
+        {
+          "kind": "tests",
+          "path": "build/test-results.json",
+          "status": "pass",
+          "summary": "Simulated unit and integration suite passed."
+        }
+      ],
+      "finishedAt": "2026-07-24T22:18:00.657Z",
+      "name": "build",
+      "startedAt": "2026-07-24T22:18:00.656Z",
+      "status": "passed",
+      "summary": "A bounded implementation work order was produced for a coding agent."
+    },
+    {
+      "artifacts": [
+        "review/review.json"
+      ],
+      "blockedBy": [],
+      "evidence": [
+        {
+          "kind": "review",
+          "path": "review/review.json",
+          "status": "pass",
+          "summary": "Workflow review completed; real diff review remains adapter responsibility."
+        }
+      ],
+      "finishedAt": "2026-07-24T22:18:00.658Z",
+      "name": "review",
+      "startedAt": "2026-07-24T22:18:00.657Z",
+      "status": "passed",
+      "summary": "Review found no simulated release blocker; production adapters must review the actual diff."
+    },
+    {
+      "artifacts": [
+        "qa/browser-report.json"
+      ],
+      "blockedBy": [],
+      "evidence": [
+        {
+          "kind": "browser",
+          "path": "qa/browser-report.json",
+          "status": "pass",
+          "summary": "4 simulated browser scenarios passed."
+        }
+      ],
+      "finishedAt": "2026-07-24T22:18:00.659Z",
+      "name": "qa",
+      "startedAt": "2026-07-24T22:18:00.658Z",
+      "status": "passed",
+      "summary": "4 acceptance scenarios verified by the deterministic mock browser."
+    },
+    {
+      "artifacts": [
+        "release/release-manifest.json"
+      ],
+      "blockedBy": [],
+      "evidence": [
+        {
+          "kind": "rollback",
+          "path": "release/release-manifest.json",
+          "status": "planned",
+          "summary": "Rollback sequence is explicit and required before production approval."
+        }
+      ],
+      "finishedAt": "2026-07-24T22:18:00.660Z",
+      "name": "release",
+      "startedAt": "2026-07-24T22:18:00.659Z",
+      "status": "passed",
+      "summary": "Release manifest prepared; irreversible actions remain gated."
+    },
+    {
+      "artifacts": [
+        "docs/docs-checklist.json"
+      ],
+      "blockedBy": [],
+      "evidence": [
+        {
+          "kind": "docs",
+          "path": "docs/docs-checklist.json",
+          "status": "planned",
+          "summary": "Required documentation surfaces identified."
+        }
+      ],
+      "finishedAt": "2026-07-24T22:18:00.661Z",
+      "name": "docs",
+      "startedAt": "2026-07-24T22:18:00.660Z",
+      "status": "passed",
+      "summary": "Documentation drift checklist generated from the feature contract."
+    },
+    {
+      "artifacts": [
+        "observe/measurement-plan.json"
+      ],
+      "blockedBy": [],
+      "evidence": [
+        {
+          "kind": "telemetry",
+          "path": "observe/measurement-plan.json",
+          "status": "planned",
+          "summary": "Metric and guardrail review cadence defined."
+        }
+      ],
+      "finishedAt": "2026-07-24T22:18:00.661Z",
+      "name": "observe",
+      "startedAt": "2026-07-24T22:18:00.661Z",
+      "status": "passed",
+      "summary": "Post-release measurement and decision loop specified."
+    }
+  ],
+  "status": "ready"
+}

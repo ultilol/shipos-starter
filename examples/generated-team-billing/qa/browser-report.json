@@ -1,0 +1,44 @@
+{
+  "accessibility": {
+    "standard": "WCAG 2.2 AA",
+    "status": "planned"
+  },
+  "baseUrl": "http://127.0.0.1:3000",
+  "consoleErrors": [],
+  "disclaimer": "Replace MockBrowserVerifier with Playwright for real screenshots and traces.",
+  "failedRequests": [],
+  "scenarios": [
+    {
+      "criterion": "Owner can enter a valid payment method",
+      "id": "AC-1",
+      "screenshot": "qa/screenshots/ac-1.png",
+      "simulated": true,
+      "status": "pass",
+      "trace": "qa/traces/ac-1.zip"
+    },
+    {
+      "criterion": "Checkout shows seat count, unit price, and monthly total",
+      "id": "AC-2",
+      "screenshot": "qa/screenshots/ac-2.png",
+      "simulated": true,
+      "status": "pass",
+      "trace": "qa/traces/ac-2.zip"
+    },
+    {
+      "criterion": "Failed payment displays a recoverable error without creating a subscription",
+      "id": "AC-3",
+      "screenshot": "qa/screenshots/ac-3.png",
+      "simulated": true,
+      "status": "pass",
+      "trace": "qa/traces/ac-3.zip"
+    },
+    {
+      "criterion": "Existing single-user customers remain unchanged",
+      "id": "AC-4",
+      "screenshot": "qa/screenshots/ac-4.png",
+      "simulated": true,
+      "status": "pass",
+      "trace": "qa/traces/ac-4.zip"
+    }
+  ]
+}

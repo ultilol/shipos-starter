@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "repository": {
+    "name": "acme-saas",
+    "path": "../acme-saas",
+    "baseBranch": "main",
+    "commit": "example-commit-7f3a9c2"
+  },
+  "feature": {
+    "title": "Team Billing",
+    "outcome": "A workspace owner can add a payment method and see a clear monthly team total before confirming checkout.",
+    "user": "Workspace owner of a small B2B SaaS team",
+    "constraints": [
+      "Use the existing billing provider abstraction",
+      "No destructive migration",
+      "Keep the feature behind a flag",
+      "Preserve the current single-user plan"
+    ],
+    "nonGoals": [
+      "Annual billing",
+      "Usage-based pricing",
+      "Tax calculation outside the existing provider"
+    ],
+    "acceptanceCriteria": [
+      "Owner can enter a valid payment method",
+      "Checkout shows seat count, unit price, and monthly total",
+      "Failed payment displays a recoverable error without creating a subscription",
+      "Existing single-user customers remain unchanged"
+    ],
+    "successMetric": "At least 70% of invited workspace owners complete checkout within seven days"
+  },
+  "risk": {
+    "touchesProduction": false,
+    "destructiveMigration": false,
+    "externalCommunication": false,
+    "spendChange": false
+  },
+  "approvals": {},
+  "requestedBy": "founder@example.test"
+}

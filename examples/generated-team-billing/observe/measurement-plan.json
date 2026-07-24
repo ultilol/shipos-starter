@@ -1,0 +1,15 @@
+{
+  "checkpoints": [
+    "1 hour",
+    "24 hours",
+    "7 days"
+  ],
+  "guardrails": [
+    "error rate",
+    "latency",
+    "support contacts",
+    "rollback events"
+  ],
+  "nextDecision": "keep, iterate, roll back, or remove",
+  "primaryMetric": "At least 70% of invited workspace owners complete checkout within seven days"
+}

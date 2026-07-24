@@ -1,0 +1,40 @@
+{
+  "acceptanceCriteria": [
+    "Owner can enter a valid payment method",
+    "Checkout shows seat count, unit price, and monthly total",
+    "Failed payment displays a recoverable error without creating a subscription",
+    "Existing single-user customers remain unchanged"
+  ],
+  "approach": "Smallest vertical slice that satisfies every acceptance criterion.",
+  "constraints": [
+    "Use the existing billing provider abstraction",
+    "No destructive migration",
+    "Keep the feature behind a flag",
+    "Preserve the current single-user plan"
+  ],
+  "phases": [
+    {
+      "name": "contract",
+      "output": "types, API boundaries, migration impact"
+    },
+    {
+      "name": "implementation",
+      "output": "minimal native-feeling patch"
+    },
+    {
+      "name": "verification",
+      "output": "tests plus browser evidence"
+    },
+    {
+      "name": "release",
+      "output": "flagged rollout with rollback"
+    }
+  ],
+  "risks": {
+    "destructiveMigration": false,
+    "externalCommunication": false,
+    "spendChange": false,
+    "touchesProduction": false
+  },
+  "title": "Team Billing"
+}
